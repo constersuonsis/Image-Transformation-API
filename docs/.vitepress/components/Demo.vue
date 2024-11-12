@@ -86,6 +86,7 @@ const requestUrl = computed(() => {
   border-radius: 14px;
   padding: 20px;
   background: linear-gradient(180deg, rgba(32, 128, 176, 0.08), rgba(32, 128, 176, 0.02));
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
   margin: 20px 0;
 }
 
